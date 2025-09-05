@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bize Özel ❤</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+        
+        .dancing-script { font-family: 'Dancing Script', cursive; }
+        .poppins { font-family: 'Poppins', sans-serif; }
+        
+        .heart-float {
+            animation: heartFloat 3s ease-in-out infinite;
+        }
+        
+        @keyframes heartFloat {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(5deg); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .love-gradient {
+            background: linear-gradient(135deg, #ff6b6b, #ff8e8e, #ffa8a8);
+        }
+        
+        .memory-card {
+            transition: all 0.3s ease;
+        }
+        
+        .memory-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(255, 107, 107, 0.3);
+        }
+        
+        .sparkle {
+            animation: sparkle 2s linear infinite;
+        }
+        
+        @keyframes sparkle {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+        }
+
+        .falling-heart {
+            position: fixed;
+            top: -50px;
+            font-size: 2rem;
+            pointer-events: none;
+            z-index: 1000;
+            animation: fall 3s linear forwards;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen love-gradient poppins">
+    <!-- Header -->
+    <header class="text-center py-12 fade-in">
+        <div class="heart-float text-6xl mb-4">❤</div>
+        <h1 class="dancing-script text-5xl md:text-7xl text-white font-bold mb-2">
+            Bize Özel
+        </h1>
+        <h2 class="dancing-script text-3xl md:text-5xl text-pink-200 font-semibold mb-4">
+            Yusuf ❤ Hira
+        </h2>
+        <p class="text-white text-lg md:text-xl opacity-90 max-w-2xl mx-auto px-4">
+            Bu site sadece sen ve ben için... Aşkımızın her anını burada saklıyorum 💕
+        </p>
+    </header>
+
+    <!-- Ana İçerik -->
+    <main class="container mx-auto px-4 pb-12">
+        <!-- Aşk Mesajı Bölümü -->
+        <section class="mb-16 fade-in">
+            <div class="bg-white/20 backdrop-blur-sm rounded-3xl p-8 md:p-12 text-center">
+                <h2 class="dancing-script text-4xl md:text-5xl text-white mb-6">
+                    Seni Seviyorum ✨
+                </h2>
+                <p class="text-white text-lg md:text-xl leading-relaxed max-w-3xl mx-auto">
+                    Her gün seninle geçirdiğim anlar hayatımın en güzel hediyesi. 
+                    Gülüşün güneşim, sesın melodim, varlığın huzurum. 
+                    Bu site bizim aşkımızın küçük bir yansıması... 💖
+                </p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <span class="sparkle text-2xl">⭐</span>
+                    <span class="sparkle text-2xl" style="animation-delay: 0.5s">💫</span>
+                    <span class="sparkle text-2xl" style="animation-delay: 1s">✨</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Anılarımız Bölümü -->
+        <section class="mb-16">
+            <h2 class="dancing-script text-4xl md:text-5xl text-white text-center mb-12">
+                Güzel Anılarımız 📸
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="memory-card bg-white/25 backdrop-blur-sm rounded-2xl p-6 text-center">
+                    <div class="text-6xl mb-4">🌹</div>
+                    <h3 class="dancing-script text-2xl text-white mb-3">İlk Buluşmamız</h3>
+                    <p class="text-white/90 text-sm">
+                        O gün kalbim çok hızlı atıyordu... Şimdi de aynı hızla atıyor 💕
+                    </p>
+                </div>
+                
+                <div class="memory-card bg-white/25 backdrop-blur-sm rounded-2xl p-6 text-center">
+                    <div class="text-6xl mb-4">🎂</div>
+                    <h3 class="dancing-script text-2xl text-white mb-3">Doğum Günün</h3>
+                    <p class="text-white/90 text-sm">
+                        Seni mutlu etmek için elimden geleni yaptığım en özel gün ✨
+                    </p>
+                </div>
+                
+                <div class="memory-card bg-white/25 backdrop-blur-sm rounded-2xl p-6 text-center">
+                    <div class="text-6xl mb-4">🌙</div>
+                    <h3 class="dancing-script text-2xl text-white mb-3">Yıldızları İzlediğimiz Gece</h3>
+                    <p class="text-white/90 text-sm">
+                        Gökyüzündeki yıldızlar senin gözlerinin yanında soluk kalıyor 🌟
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Aşk Sayacı -->
+        <section class="mb-16">
+            <div class="bg-white/20 backdrop-blur-sm rounded-3xl p-8 text-center">
+                <h2 class="dancing-script text-4xl text-white mb-6">Birlikte Geçirdiğimiz Zaman ⏰</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-bold text-white" id="days">0</div>
+                        <div class="text-white/80 text-sm">Gün</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-bold text-white" id="hours">0</div>
+                        <div class="text-white/80 text-sm">Saat</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-bold text-white" id="minutes">0</div>
+                        <div class="text-white/80 text-sm">Dakika</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-bold text-white" id="seconds">0</div>
+                        <div class="text-white/80 text-sm">Saniye</div>
+                    </div>
+                </div>
+                <p class="text-white/90 mt-6 text-sm">
+                    * Sevgili olduğumuz gün baz alınmıştır
+                </p>
+            </div>
+        </section>
+
+        <!-- Aşk Notları -->
+        <section class="mb-16">
+            <h2 class="dancing-script text-4xl md:text-5xl text-white text-center mb-12">
+                Sana Yazdığım Notlar 💌
+            </h2>
+            <div class="space-y-6">
+                <div class="bg-white/25 backdrop-blur-sm rounded-2xl p-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-2xl">💕</div>
+                        <div>
+                            <p class="text-white italic">
+                                "Seninle geçirdiğim her an, hayatımın en değerli hazinesi..."
+                            </p>
+                            <div class="text-white/70 text-sm mt-2">- Seni seven kişiden</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/25 backdrop-blur-sm rounded-2xl p-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-2xl">🌸</div>
+                        <div>
+                            <p class="text-white italic">
+                                "Gülüşün karanlık günlerimi aydınlatan tek ışık..."
+                            </p>
+                            <div class="text-white/70 text-sm mt-2">- Sana aşık olan kişiden</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/25 backdrop-blur-sm rounded-2xl p-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-2xl">🦋</div>
+                        <div>
+                            <p class="text-white italic">
+                                "Seninle olmak, cennette yaşamak gibi..."
+                            </p>
+                            <div class="text-white/70 text-sm mt-2">- Kalbin sahibinden</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sürpriz Buton -->
+        <section class="text-center">
+            <button onclick="showSurprise()" class="bg-white/30 hover:bg-white/40 backdrop-blur-sm text-white font-semibold py-4 px-8 rounded-full text-lg transition-all duration-300 transform hover:scale-105">
+                Sürpriz! 🎁
+            </button>
+            
+            <div id="surprise" class="hidden mt-8 bg-white/20 backdrop-blur-sm rounded-3xl p-8">
+                <div class="text-6xl mb-4">💖</div>
+                <h3 class="dancing-script text-3xl text-white mb-4">Sürprizim Bu!</h3>
+                <p class="text-white text-lg">
+                    Bu site sadece başlangıç... Seninle yaşayacağımız nice güzel anılar var! 
+                    Seni sonsuza kadar seveceğim 💕✨
+                </p>
+                <div class="mt-6 flex justify-center space-x-2">
+                    <span class="text-2xl animate-bounce">💕</span>
+                    <span class="text-2xl animate-bounce" style="animation-delay: 0.1s">💖</span>
+                    <span class="text-2xl animate-bounce" style="animation-delay: 0.2s">💕</span>
+                    <span class="text-2xl animate-bounce" style="animation-delay: 0.3s">💖</span>
+                    <span class="text-2xl animate-bounce" style="animation-delay: 0.4s">💕</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Aşk sayacı - Sevgili olduğunuz gün
+        const startDate = new Date('2022-10-01T01:45:00'); 
+        
+        function updateCounter() {
+            const now = new Date();
+            const difference = now - startDate;
+            
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+            
+            document.getElementById('days').textContent = days;
+            document.getElementById('hours').textContent = hours;
+            document.getElementById('minutes').textContent = minutes;
+            document.getElementById('seconds').textContent = seconds;
+        }
+        
+        setInterval(updateCounter, 1000);
+        updateCounter();
+        
+        // Sürpriz fonksiyonu
+        function showSurprise() {
+            const surprise = document.getElementById('surprise');
+            if (!surprise.classList.contains('hidden')) return; // Tekrar çalışmasın
+            
+            surprise.classList.remove('hidden');
+            surprise.classList.add('fade-in');
+            createHearts();
+        }
+        
+        function createHearts() {
+            for (let i = 0; i < 20; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = '💖';
+                    heart.classList.add('falling-heart');
+                    heart.style.left = Math.random() * 100 + 'vw';
+                    
+                    document.body.appendChild(heart);
+                    
+                    setTimeout(() => {
+                        heart.remove();
+                    }, 3000);
+                }, i * 100);
+            }
+        }
+    </script>
+</body>
+</html>
